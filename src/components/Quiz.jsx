@@ -53,7 +53,7 @@ function Quiz({
     ].sort(() => Math.random() - 0.5);
 
     setShuffledOptions(options);
-    setSelectedOption(null); // Reset selected option for new question
+    setSelectedOption(null); 
   }, [currentIndex, questions]);
 
   if (loading) return <h2 className="loading-message">Loading questions...</h2>;
